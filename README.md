@@ -173,5 +173,3 @@ This project is open-source and available for educational and practical travel-p
 <div align="center">
 <sub>Built using Python, FastAPI, LangGraph, Groq & Tavily</sub>
 </div>
-
-
